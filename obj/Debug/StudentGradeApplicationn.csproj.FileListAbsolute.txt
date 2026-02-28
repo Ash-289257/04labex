@@ -1,0 +1,10 @@
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\obj\Debug\StudentGradeApplicationn.csproj.AssemblyReference.cache
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\obj\Debug\StudentGradeApplicationn.Form1.resources
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\obj\Debug\StudentGradeApplicationn.Properties.Resources.resources
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\obj\Debug\StudentGradeApplicationn.csproj.GenerateResource.cache
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\obj\Debug\StudentGradeApplicationn.csproj.CoreCompileInputs.cache
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\bin\Debug\StudentGradeApplicationn.exe.config
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\bin\Debug\StudentGradeApplicationn.exe
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\bin\Debug\StudentGradeApplicationn.pdb
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\obj\Debug\StudentGradeApplicationn.exe
+C:\Users\Guanio.289257\source\repos\StudentGradeApplicationn\StudentGradeApplicationn\obj\Debug\StudentGradeApplicationn.pdb
